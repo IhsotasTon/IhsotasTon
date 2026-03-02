@@ -8,7 +8,6 @@
   **Mobile** — React Native · Expo                                                                                                                           
   **Backend** — Node.js · Bun · Hono · Elysia
   **Web3** — Solidity · Hardhat · The Graph · EVM · ICP · Solana
-  **Infra** — Docker · EAS Build
 
   ## 🚀 Open Source
 
