@@ -4,8 +4,8 @@
    
   ## 🛠 Stack                                                                                                                                                 
                                                                   
-  **Frontend** — React · Next.js · TypeScript · TailwindCSS · Zustand · React Query
-  **Mobile** — React Native · Expo
+  **Frontend** — React · Next.js · TypeScript · TailwindCSS · Zustand · React Query                                                                          
+  **Mobile** — React Native · Expo                                                                                                                           
   **Backend** — Node.js · Bun · Hono · Elysia
   **Web3** — Solidity · Hardhat · The Graph · EVM · ICP · Solana
   **Infra** — Docker · EAS Build
