@@ -1,33 +1,27 @@
-# Hi, I'm Kane 👋
+ # Hey, I'm Kane 🤙
 
-  Fullstack-leaning frontend developer with 7 years of experience in Web3 and cross-platform mobile development.                                             
+  7 years building Web3 frontends & cross-platform mobile apps.                                                                                              
    
-  ## What I Do                                                                                                                                               
+  ## 🛠 Stack                                                                                                                                                 
                                                                   
-  - **Frontend**: React, Next.js, TypeScript, TailwindCSS — high-performance web apps with DeFi focus (DEX, lending, liquidity mining)
-  - **Mobile**: React Native & Expo — native-grade cross-platform apps with complex navigation and performance tuning
-  - **Backend**: Node.js/Bun, Hono/Elysia — lightweight, high-performance API services and real-time WebSocket integrations
-  - **Blockchain**: Solidity smart contracts, wallet integrations (ICP, EVM, Solana), NFT marketplaces, on-chain data indexing with The Graph
+  **Frontend** — React · Next.js · TypeScript · TailwindCSS · Zustand · React Query
+  **Mobile** — React Native · Expo
+  **Backend** — Node.js · Bun · Hono · Elysia
+  **Web3** — Solidity · Hardhat · The Graph · EVM · ICP · Solana
+  **Infra** — Docker · EAS Build
 
-  ## Open Source
+  ## 🚀 Open Source
 
-  - [expo-kline-chart](https://github.com/IhsotasTon/expo-kline-chart) — High-performance native K-line chart for React Native/Expo, inspired by Binance's
-  mobile trading UI. Built with Swift (iOS) & Kotlin (Android) for optimal rendering.
+  📊 [expo-kline-chart](https://github.com/IhsotasTon/expo-kline-chart) — Native K-line chart for React Native/Expo. Swift + Kotlin, Binance-style UI.
 
-  ## Experience Highlights
+  ## 💼 Highlights
 
-  - Led fullstack frontend development for crypto trading platforms including CEX, meme token launchpads, and Solana mobile wallets
-  - Built end-to-end NFT marketplaces with ERC-721/1155 support, auction systems, and trade history visualization
-  - Developed Chrome extension wallets integrating ICP and EVM chains using Plasmo
-  - Built blockchain explorers and wallet SDKs for the DREP Chain ecosystem
-  - Delivered smart contract development, testing, and deployment using Hardhat, with subgraph indexing via The Graph
+  - 🏦 Fullstack frontend for CEX, meme launchpads & Solana mobile wallets
+  - 🖼 End-to-end NFT marketplaces (ERC-721/1155, auctions, trade history)
+  - 🧩 Chrome extension wallets — ICP & EVM via Plasmo
+  - 📜 Smart contract dev & on-chain indexing with The Graph
 
-  ## Tech Stack
-
-  React · Next.js · TypeScript · React Native · Expo · TailwindCSS · Zustand · React Query · Node.js · Bun · Hono · Elysia · Solidity · Hardhat · The Graph ·
-   Docker
-
-  ## Contact
+  ## 📬 Reach Me
 
   📧 notAsatoshi@protonmail.com
   🐙 [GitHub](https://github.com/IhsotasTon)
